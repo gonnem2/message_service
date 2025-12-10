@@ -1,0 +1,6 @@
+aiokafka
+pydantic
+pydantic-settings
+redis==5.0.1
+aiosmtplib
+certifi
